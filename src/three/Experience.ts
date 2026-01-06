@@ -1,6 +1,6 @@
 //logique Three.js (scène, caméra, rendu, animations)
 
-//sample code :
+//sample code :a 
 
 import * as THREE from "three";
 
